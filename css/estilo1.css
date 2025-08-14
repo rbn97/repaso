@@ -1,0 +1,15 @@
+body{
+    background-color:burlywood;
+    /*color: green;*/
+}
+h1{
+    color: red;
+}
+p{
+    color: blue;
+    background-color: yellow;
+}
+img{
+    height: 100px;
+    width: 100px;
+}
